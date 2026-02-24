@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Netflix-style Webpage</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      background-color: #141414;
+      color: #fff;
+      font-family: 'Helvetica Neue', sans-serif;
+    }
+
+    .navbar-brand {
+      color: rgb(186, 122, 216) !important;
+      font-weight: bold;
+      font-size: 1.8rem;
+    }
+
+    .nav-link {
+      color: #fff !important;
+      margin-right: 15px;
+      transition: color 0.2s ease;
+    }
+
+    .nav-link:hover {
+      color: #e50914 !important;
+    }
+
+    .hero {
+      background-image: url('https://cdn.pixabay.com/photo/2023/02/13/02/34/spiderman-7786392_1280.jpg');
+      background-size: cover;
+      background-position: center;
+      height: 80vh;
+      display: flex;
+      align-items: center;
+      position: relative;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(to top, rgba(20,20,20,0.9), rgba(20,20,20,0.3));
+      z-index: 1;
+    }
+
+    .hero .container {
+      position: relative;
+      z-index: 2;
+    }
+
+    .hero h1 {
+      font-size: 3.5rem;
+      font-weight: bold;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      margin: 15px 0;
+    }
+
+    .btn-danger {
+      background-color: #e50914;
+      border: none;
+      padding: 10px 25px;
+      font-size: 1.1rem;
+      transition: background 0.3s;
+    }
+
+    .btn-danger:hover {
+      background-color: #b20710;
+    }
+
+    h2 {
+      font-size: 1.7rem;
+      font-weight: bold;
+      margin-bottom: 20px;
+    }
+
+    .movie-row {
+      display: flex;
+      overflow-x: auto;
+      gap: 15px;
+      padding-bottom: 15px;
+    }
+
+    .movie-row::-webkit-scrollbar {
+      height: 8px;
+    }
+
+    .movie-row::-webkit-scrollbar-thumb {
+      background-color: #555;
+      border-radius: 4px;
+    }
+
+    .movie-card {
+      flex: 0 0 auto;
+      width: 200px;
+      border-radius: 8px;
+      overflow: hidden;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .movie-card img {
+      width: 100%;
+      height: 300px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+
+    .movie-card:hover {
+      transform: scale(1.05);
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.6);
+    }
+
+    @media (max-width: 768px) {
+      .hero h1 {
+        font-size: 2.2rem;
+      }
+
+      .movie-card {
+        width: 150px;
+      }
+
+      .movie-card img {
+        height: 225px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand" href="#">Sripatum University</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Instargram </a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Facebook</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">YouTube</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="container">
+        <h1 style="color: rgb(186, 122, 216);">Sakdipong soonthonwatnakit</h1>
+      <p>Hello My name is Miles  !!.</p>
+      <button class="btn btn-danger">Watch Now</button>
+    </div>
+  </section>
+  <section class="container mt-5">
+    <h2>Popular on NetflixClone</h2>
+    <div class="movie-row">
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+            <div class="container d-flex align-items-center">
+                  </a>
+                </li>
+              </ul>
+              <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+              </button>
+              <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                  <a class="navbar-brand" href="#">My Contact</a>
+                  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                  </button>
+                  <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                      <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+                  <ul class="navbar-nav d-flex flex-row align-items-center">
+                    <li class="nav-item">
+                      <a class="nav-link d-flex align-items-center" href="https://www.instagram.com/ktslxepz" target="_blank" rel="noopener noreferrer">
+                        <img src="https://cdn-icons-png.flaticon.com/24/2111/2111463.png" alt="Instagram" style="margin-right: 6px;">
+                        Instagram
+                      </a>
+                    </li>
+                    <li class="nav-item">
+                      <a class="nav-link d-flex align-items-center" href="https://www.facebook.com/yourusername" target="_blank" rel="noopener noreferrer">
+                        <img src="https://cdn-icons-png.flaticon.com/24/733/733547.png" alt="Facebook" style="margin-right: 6px;">
+                        Facebook
+                      </a>
+                    </li>
+                  </ul>
+                </ul>
+              </div>
+            </div>
+          </nav>  
+      <div class="movie-card">
+        <img src="https://cdn.pixabay.com/photo/2023/02/13/02/34/spiderman-7786392_1280.jpg" alt="Movie 3">
+      </div>
+      <div class="movie-card">
+        <img src="https://cdn.pixabay.com/photo/2023/05/19/14/06/ai-generated-8004661_1280.jpg" alt="Movie 4">
+      </div>
+      <div class="movie-card">
+        <img src="https://cdn.pixabay.com/photo/2023/05/23/05/47/spiderman-8011929_960_720.png" alt="Movie 5">
+      </div>
+    </div>
+  </section>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
